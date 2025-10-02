@@ -57,7 +57,7 @@ const TwoPointerPractice = () => {
     
     return slow + 1;
 }`,
-      explanation: "Slow pointer tracks the position for the next unique element. Fast pointer scans through the array. When we find a new unique element, we move it to the slow pointer position."
+      explanation: "Slow pointer tracks the position for next unique element. Fast pointer scans through the array. When we find a new unique element, we move it to the slow pointer position."
     },
     {
       id: 3,
